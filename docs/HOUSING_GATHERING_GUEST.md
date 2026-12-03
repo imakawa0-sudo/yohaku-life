@@ -31,4 +31,4 @@
 
 食事の受取上限に近い状態では、別の人の料理が先に完成しても、まだ食べていない参加者の分を取り消して戻せる空きを確保する。以前の保存ですでに上限まで食事が積まれていた場合は、入りきらない取り置き分を「返却待ちの食事」に表示する。本当に一食を食べるなどして空きができると、その分だけ共同備蓄へ戻る。再読込や取り置きのやり直しで食事は増えない。[備蓄上限と取消を再現する試験](../tests/reform-gathering-meal-refund.test.ts)
 
-EAは『The Sims 4 For Rent』で住戸と共有空間、所有者と居住者の区別を説明している。Kenshiは建物を購入して拠点や商いに使う暮らしを、RimWorldは一緒に暮らす人の関係や住み替えを扱う。今回の比較では部屋を普段使う権利と一回の参加を区別した。[EAの住戸と共有空間](https://help.ea.com/en/articles/the-sims/the-sims-4/for-rent-residential-rentals-guide/)・[Kenshiの開発者による紹介](https://store.steampowered.com/app/233860/Kenshi/)・[RimWorld公式](https://rimworldgame.com/)
+EAは『The Sims 4 For Rent』で住戸と共有空間、所有者と居住者の区別を説明している。Kenshiは建物を購入して拠点や商いに使う暮らしを、RimWorldは一緒に暮らす人の関係や住み替えを扱う。今回の比較では部屋を普段使う権利と一回の参加を区別した。部屋ごとの普段の利用許可、入居による加算、入室・設備利用それぞれの拒否理由は[一室に住むことと、家具を使うこと](HOUSING_ROOM_LODGING.md)にまとめる。[EAの住戸と共有空間](https://help.ea.com/en/articles/the-sims/the-sims-4/for-rent-residential-rentals-guide/)・[Kenshiの開発者による紹介](https://store.steampowered.com/app/233860/Kenshi/)・[RimWorld公式](https://rimworldgame.com/)
